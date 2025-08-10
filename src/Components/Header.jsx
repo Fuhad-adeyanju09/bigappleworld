@@ -2,26 +2,28 @@ import { useEffect, useState } from 'react';
 import Navbar from './Navbar';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import hero1 from '../img/hero1.png'
+import hero2 from '../img/hero2.png'
+import hero3 from '../img/hero3.png'
 
-// Array of slides
 const slides = [
   {
     id: 1,
-    image: '/src/img/hero1.png',
+    image: hero1,
     heading: 'Redefining Skincare for Every You',
     subheading: 'TIMELESS BEAUTY',
     description: 'Crafted with love and care, our products are designed to bring out your unique beauty, inside and out.',
   },
   {
     id: 2,
-    image: '/src/img/hero2.png',
+    image: hero2,
     heading: 'Nature Meets Science in Every Drop',
     subheading: 'PURE INGREDIENTS',
     description: 'We blend the best of nature and science to give your skin the care it deserves.',
   },
   {
     id: 3,
-    image: '/src/img/hero3.png',
+    image: hero3,
     heading: 'Glow Naturally, Live Confidently',
     subheading: 'REAL RESULTS',
     description: 'Our skincare is made to highlight your natural glow—without compromise.',
