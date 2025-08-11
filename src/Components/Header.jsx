@@ -40,7 +40,7 @@ const Header = () => {
       setCurrentIndex((prevIndex) =>
         prevIndex === slides.length - 1 ? 0 : prevIndex + 1
       );
-    }, 5000); // Change slide every 5 seconds
+    }, 5000);
 
     return () => clearInterval(interval);
   }, []);
@@ -55,11 +55,7 @@ const Header = () => {
       }}
     >
       <Navbar />
-
-      {/* Dark overlay for better text readability */}
       <div className="absolute inset-0 bg-opacity-40 z-0" />
-
-      {/* Text content */}
       <div
         data-aos="fade-up"
         key={currentSlide.id}

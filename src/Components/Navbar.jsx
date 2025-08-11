@@ -7,15 +7,14 @@ function Navbar() {
   const [show, setShow] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
 
-  // Scroll listener to show/hide navbar
   useEffect(() => {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
 
       if (currentScrollY > lastScrollY && currentScrollY > 80) {
-        setShow(false); // scrolling down
+        setShow(false);
       } else {
-        setShow(true); // scrolling up
+        setShow(true); 
       }
 
       setLastScrollY(currentScrollY);
@@ -32,13 +31,11 @@ function Navbar() {
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
-          {/* Logo */}
           <div className="text-xl font-bold text-green-900 flex items-center gap-2">
             <img src={logo} alt="logo" className="w-9" />
             Bigappleworld
           </div>
 
-          {/* Desktop Nav */}
           <div className="hidden md:flex space-x-6">
             <a href="#" className="text-green-900 hover:text-green-600 transition">Home</a>
             <a href="#" className="text-green-900 hover:text-green-600 transition">Products</a>
@@ -46,7 +43,6 @@ function Navbar() {
             <a href="#" className="text-green-900 hover:text-green-600 transition">Contact</a>
           </div>
 
-          {/* Mobile Hamburger */}
           <div className="md:hidden">
             <StyledWrapper>
               <label className="burger" htmlFor="burger">
@@ -64,8 +60,6 @@ function Navbar() {
           </div>
         </div>
       </div>
-
-      {/* Mobile Nav Dropdown */}
       <div className={`md:hidden overflow-hidden transition-all duration-500 ease-in-out ${
           open ? 'max-h-60 opacity-100' : 'max-h-0 opacity-0'
         }`}>
